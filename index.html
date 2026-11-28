@@ -30,6 +30,10 @@
 <div id="carga"><img src="icon-512.png" alt="CITIKOLD"><b>CITITRANS VACÍO</b><i></i></div>
 <iframe id="app" title="CITITRANS VACÍO" allow="geolocation; clipboard-write"
   src="https://script.google.com/macros/s/AKfycbzRxVldF_HK3aUNBGyF27ozX-i6y2yT-T6f_mFLbNRqCVee0TDVoSwK-c6JYi-FQRP7/exec"></iframe>
+<div id="and" style="position:fixed;left:12px;right:12px;bottom:12px;background:#0B1437;color:#fff;border-radius:18px;padding:14px 40px 14px 16px;box-shadow:0 12px 30px rgba(0,0,0,.35);display:none;z-index:9;font-size:14px;line-height:1.45"><button aria-label="Cerrar" onclick="this.parentNode.style.display='none'" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#94A3B8;font-size:20px">✕</button>
+  🤖 <b style="color:#F5A35C">Instala la app en tu Android</b>
+  <a href="CITITRANS-VACIO.apk" download style="display:block;margin-top:10px;padding:12px;border-radius:12px;background:linear-gradient(135deg,#E0661C,#F59E0B);color:#fff;font-weight:800;text-align:center;text-decoration:none">⬇ DESCARGAR CITITRANS VACÍO</a>
+</div>
 <div id="inst"><button aria-label="Cerrar" onclick="this.parentNode.style.display='none'">✕</button>
   📲 <b>Instala la app en tu iPhone:</b><br>toca <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg> <b>Compartir</b> y luego <b>"Agregar a pantalla de inicio"</b>.
 </div>
@@ -48,6 +52,9 @@
   var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   var instalada = window.navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
   if (ios && !instalada) setTimeout(function(){ document.getElementById('inst').style.display = 'block'; }, 2500);
+  /* Android en el navegador (no dentro de la app): botón para descargar la app */
+  var android = /android/i.test(navigator.userAgent) && !/CititransVacioApp/.test(navigator.userAgent);
+  if (android && !instalada) setTimeout(function(){ document.getElementById('and').style.display = 'block'; }, 2500);
 </script>
 </body>
 </html>
