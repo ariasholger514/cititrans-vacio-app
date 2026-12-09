@@ -1,0 +1,1 @@
+{"E": [{"f": "Codigo", "o": "function fullPuede_(ch, pin) { if (/PEREIRA/i.test(String(ch || ''))) return true;", "n": "function fullPuede_(ch, pin) { if (/PEREIRA|HOLGER ARIAS/i.test(String(ch || ''))) return true; /* HOLGER ARIAS: TEMPORAL solo para su prueba, quitar al terminar */"}], "H": {"Codigo": "17180a8acc1e13301f667a798bc3c2daa62eaa4211131d3df483e718f23b27ab"}}
