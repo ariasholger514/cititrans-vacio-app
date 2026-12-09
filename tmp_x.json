@@ -1,1 +1,0 @@
-{"E": [{"f": "Chofer", "o": "if (!P || !P.length || !P[0] || !P[0].tu) { el.style.display = 'none';", "n": "if (!P || !P.length || !P[0] || !P[0].tu || P[0].op === 'F') { el.style.display = 'none'; /* v223: FULL no se anuncia arriba; solo el bot\u00f3n de abajo */"}], "H": {"Chofer": "3bf2b00dbbf65ba14bc35476c8c0b04140f6574d30a4072d5b1156646b0ff5b5"}}
