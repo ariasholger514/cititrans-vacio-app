@@ -1,1 +1,0 @@
-{"E": [{"f": "Monitor", "o": "<option value=\"\">' + (r.pl ? esc(sp(r.pl)) + ' fija' : '\u2014 placa \u2014') + '</option>' + og(r.pd[i], r.pl, sp)", "n": "<option value=\"\">' + (r.pl ? esc(r.pl) + ' fija' : '\u2014 placa \u2014') + '</option>' + og(r.pd[i], r.pl) /* v231: placa completa */"}], "H": {"Monitor": "5b41054619ab6c16ab2874c984063359f39f424528e623751a69d275ea18d23b"}}
